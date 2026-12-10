@@ -1,5 +1,5 @@
 {
-  "release": "0.2.2",
+  "release": "0.2.3",
   "dataSchema": 1,
   "arch": "x86_64",
   "base": {
@@ -21,13 +21,13 @@
     "tarball": "node-v24.22.2-linux-x64.tar.xz",
     "sha256": "48cc0e21e048790e54c0cf5749c2725005313d652651c40b7a21feb9697aaf75"
   },
-  "spore": "1.66.0",
-  "mohdel": "4.11.0",
+  "spore": "1.78.0",
+  "mohdel": "4.13.3",
   "pluginWeb": {
     "version": "0.2.2",
     "sha256": "1bec6bd868b724f580c974f64e8bea55e0c88ccf5abe0abc7f59d7f4f21ae9d1"
   },
-  "management": "0.6.1",
+  "management": "0.6.2",
   "curated": "https://mohdex.dev/v1",
   "services": {
     "management": {

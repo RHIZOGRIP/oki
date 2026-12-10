@@ -2,6 +2,15 @@
 
 What changed in each release of Oki, for the people who use it.
 
+## 0.2.3
+
+- The Windows installer is signed by AI For Verticals, Inc, the company behind spore. Windows names it as the publisher. Windows may still warn before the installer runs, until enough people have installed it.
+- A spore can look at a large picture, such as a scan or a photo from a phone. It is shown a smaller copy, and the file you gave it is not changed. Before, a picture of several megabytes could make the spore fail, on that message and on every one after it.
+- A spore that looked at many pictures in one conversation keeps working. Before, the conversation could grow past what the AI model accepts.
+- A follow-up message in a long conversation is answered faster and costs less with models that keep recent conversation in memory.
+- A spore carries on when the AI model sends a broken reply, instead of ending its turn on an error.
+- Oki runs on spore 1.78.0.
+
 ## 0.2.2
 
 - Oki installs on a Windows PC with 4 GB of memory. The installer asked for 8 GB, and refused many PCs sold with 8 GB, which report a little less.

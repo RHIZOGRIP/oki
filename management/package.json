@@ -1,6 +1,6 @@
 {
   "name": "@rhizogrip/oki-management",
-  "version": "0.6.1",
+  "version": "0.6.2",
   "private": true,
   "description": "Oki's management service: the one address the browser opens, /oki/ for setup and system and the rest forwarded to the web connector",
   "type": "module",
@@ -22,9 +22,9 @@
     "test": "node --test test/*.test.js"
   },
   "peerDependencies": {
-    "@rhizogrip/spore": "1.66.0",
-    "@rhizogrip/spore-cli": "1.66.0",
-    "mohdel": "4.11.0"
+    "@rhizogrip/spore": "1.78.0",
+    "@rhizogrip/spore-cli": "1.78.0",
+    "mohdel": "4.13.3"
   },
   "devDependencies": {
     "@sveltejs/adapter-static": "^3.0.10",

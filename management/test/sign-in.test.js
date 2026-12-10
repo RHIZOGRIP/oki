@@ -117,7 +117,7 @@ test('ChatGPT: the callback lands on /auth/callback, outside /oki/, its state mu
   assert.match((await backTo(await call(`/auth/callback?state=${state}&code=${GRANTED}:${nonce}`, { session: false }))).searchParams.get('error'), /no ChatGPT sign-in is waiting/, 'a callback is used once')
 })
 
-test('Google: a key Google takes is saved; one it refuses is not, and mohdel 4.11.0 reads that refusal as unknown', async () => {
+test('Google: a key Google takes is saved; one it refuses is not, and mohdel reads that refusal as unknown', async () => {
   const unknown = await (await call('/oki/api/setup/key', { method: 'POST', body: { provider: 'gemini', key: 'AIza-wrong' } })).json()
   assert.deepEqual(unknown, { saved: false, verdict: 'unknown' })
   const saved = await (await call('/oki/api/setup/key', { method: 'POST', body: { provider: 'gemini', key: 'AIza-oki-test' } })).json()
