@@ -2,6 +2,17 @@
 
 What changed in each release of Oki, for the people who use it.
 
+## 0.2.4
+
+- When a spore stops before it is done, because it reached a limit, was stopped or failed, a Continue button under its answer carries it on.
+- Stop, and the other commands, show as a plain line in the chat. Before, they looked like a message you had written.
+- While a spore works, the chat shows more of what it is doing: what it says it is working on, how far a job split into parts has got, and when it is waiting on the AI model.
+- While a spore works, a Wrap up button asks it to answer now with what it has. Stop still ends the work with no answer.
+- A message you send while a spore works has a Remove under it until the spore reads it. Once removed, the spore never reads or answers it.
+- You can write `/next` before a message to have it answered after the current work, on its own. A message without it still reaches the spore while it works.
+- A long conversation with an Anthropic model keeps working. Before, every message could fail once the conversation had grown long enough to be shortened.
+- Oki runs on spore 1.81.4. Once this release has opened your spores, an earlier release of Oki cannot read them.
+
 ## 0.2.3
 
 - The Windows installer is signed by AI For Verticals, Inc, the company behind spore. Windows names it as the publisher. Windows may still warn before the installer runs, until enough people have installed it.
